@@ -17,6 +17,8 @@ docker run -d --name connic-bridge --restart unless-stopped \
 
 ### pip
 
+Requires Python 3.11 or newer.
+
 ```bash
 pip install connic-bridge
 
